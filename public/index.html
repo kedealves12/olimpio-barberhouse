@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olímpio Barberhouse</title>
+  <link rel="icon" type="image/png" href="/navalha.png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-brand">
+        <img src="/logo.png" alt="Olímpio Barberhouse" class="logo" />
+        <div class="hero-text">
+          <span class="badge">Barbearia Premium</span>
+          <h1>Olímpio Barberhouse</h1>
+          <p>Agendamento sofisticado, rápido e organizado.</p>
+        </div>
+      </div>
+
+      <nav class="top-links">
+        <a class="link-topo" href="/index.html">Agendamento</a>
+        <a class="link-topo" href="/agenda.html">Agenda dos Barbeiros</a>
+        <a class="link-topo" href="/lucros.html">Área de Lucros</a>
+      </nav>
+    </header>
+
+    <main class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Agendamento</h2>
+          <p class="muted">
+            Horário de funcionamento: 09:00 às 19:00 • pausa de 12:00 às 13:00 • agendamento apenas para hoje ou amanhã.
+          </p>
+        </div>
+      </div>
+
+      <form id="agendamentoForm" class="form-grid">
+        <div class="field field-full">
+          <label for="cliente">Nome do cliente</label>
+          <input type="text" id="cliente" placeholder="Digite o nome do cliente" />
+        </div>
+
+        <div class="field">
+          <label for="barbeiro">Barbeiro</label>
+          <select id="barbeiro">
+            <option value="Danilo">Danilo</option>
+            <option value="Thiago">Thiago</option>
+            <option value="qualquer">Qualquer um</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="pagamento">Forma de pagamento</label>
+          <select id="pagamento">
+            <option value="pix">Pix</option>
+            <option value="cartao">Cartão</option>
+            <option value="especie">Espécie</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="servico">Serviço</label>
+          <select id="servico">
+            <option value="corte">Corte</option>
+            <option value="barba">Barba</option>
+            <option value="perfil">Perfil</option>
+            <option value="sobrancelha">Sobrancelha</option>
+            <option value="corte1sopente">Corte 1 só pente</option>
+            <option value="pigmentacao">Pigmentação</option>
+            <option value="limpezafacial">Limpeza facial</option>
+            <option value="cortebarba">Corte + barba</option>
+            <option value="cortesobrancelha">Corte + sobrancelha</option>
+            <option value="cortelimpezafacial">Corte + limpeza facial</option>
+            <option value="cortepigmentacao">Corte + pigmentação</option>
+            <option value="cortebarbasobrancelha">Corte + barba + sobrancelha</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="valorServico">Valor do serviço</label>
+          <input type="text" id="valorServico" readonly />
+        </div>
+
+        <div class="field">
+          <label for="duracaoServico">Duração do serviço</label>
+          <input type="text" id="duracaoServico" readonly />
+        </div>
+
+        <div class="field">
+          <label for="data">Data</label>
+          <input type="date" id="data" />
+        </div>
+
+        <div class="field">
+          <label for="horario">Horário de início</label>
+          <select id="horario"></select>
+        </div>
+
+        <div class="field field-full">
+          <button type="submit" class="btn-primary">Confirmar agendamento</button>
+        </div>
+      </form>
+
+      <div id="mensagem" class="message hidden"></div>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

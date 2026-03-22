@@ -1,0 +1,12 @@
+{
+  "name": "olimpio-barberhouse",
+  "version": "1.0.0",
+  "description": "Sistema profissional de barbearia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

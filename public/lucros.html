@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucros • Olímpio Barberhouse</title>
+  <link rel="icon" type="image/png" href="/navalha.png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero hero-small">
+      <div class="hero-brand">
+        <img src="/logo.png" alt="Olímpio Barberhouse" class="logo small-logo" />
+        <div class="hero-text">
+          <span class="badge">Área Protegida</span>
+          <h1>Olímpio Barberhouse</h1>
+          <p>Painel premium de lucros e lançamentos extras.</p>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="link-topo" href="/index.html">Agendamento</a>
+        <a class="link-topo" href="/agenda.html">Agenda</a>
+      </div>
+    </header>
+
+    <main class="panel">
+      <section id="loginSection">
+        <div class="panel-header">
+          <h2>Entrar</h2>
+          <p class="muted">Acesso restrito aos barbeiros autorizados.</p>
+        </div>
+
+        <form id="loginForm" class="form-grid compact">
+          <div class="field">
+            <label for="username">Usuário</label>
+            <input type="text" id="username" placeholder="Digite seu usuário" />
+          </div>
+
+          <div class="field">
+            <label for="password">Senha</label>
+            <input type="password" id="password" placeholder="Digite sua senha" />
+          </div>
+
+          <div class="field field-full">
+            <button type="submit" class="btn-primary">Entrar</button>
+          </div>
+        </form>
+
+        <div id="loginMensagem" class="message hidden"></div>
+      </section>
+
+      <section id="painelSection" class="hidden">
+        <div class="panel-header row-between">
+          <div>
+            <h2 id="painelTitulo">Painel de Lucros</h2>
+            <p id="painelSubtitulo" class="muted"></p>
+          </div>
+          <button id="logoutBtn" class="btn-secondary">Sair</button>
+        </div>
+
+        <div id="cardsLucro" class="cards-grid"></div>
+
+        <div class="panel-header" style="margin-top: 28px;">
+          <h2>Adicionar valor extra</h2>
+          <p class="muted">Lance cortes ou atendimentos feitos sem agendamento.</p>
+        </div>
+
+        <form id="extraForm" class="form-grid compact">
+          <div class="field">
+            <label for="extraValor">Valor recebido</label>
+            <input type="number" id="extraValor" placeholder="Ex.: 30" min="1" step="0.01" />
+          </div>
+
+          <div class="field">
+            <label for="extraPagamento">Forma de pagamento</label>
+            <select id="extraPagamento">
+              <option value="pix">Pix</option>
+              <option value="cartao">Cartão</option>
+              <option value="especie">Espécie</option>
+            </select>
+          </div>
+
+          <div class="field field-full">
+            <label for="extraDescricao">Descrição</label>
+            <input type="text" id="extraDescricao" placeholder="Ex.: Corte sem agendamento" />
+          </div>
+
+          <div class="field field-full">
+            <button type="submit" class="btn-primary">Salvar valor extra</button>
+          </div>
+        </form>
+
+        <div id="extraMensagem" class="message hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/lucros.js"></script>
+</body>
+</html>

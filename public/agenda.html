@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agenda • Olímpio Barberhouse</title>
+  <link rel="icon" type="image/png" href="/navalha.png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero hero-small">
+      <div class="hero-brand">
+        <img src="/logo.png" alt="Olímpio Barberhouse" class="logo small-logo" />
+        <div class="hero-text">
+          <span class="badge">Agenda Protegida</span>
+          <h1>Olímpio Barberhouse</h1>
+          <p>Agenda profissional dos barbeiros.</p>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="link-topo" href="/index.html">Agendamento</a>
+        <a class="link-topo" href="/lucros.html">Lucros</a>
+      </div>
+    </header>
+
+    <main class="panel">
+      <section id="agendaLoginSection">
+        <div class="panel-header">
+          <h2>Entrar na agenda</h2>
+          <p class="muted">Somente barbeiros autorizados podem acessar.</p>
+        </div>
+
+        <form id="agendaLoginForm" class="form-grid compact">
+          <div class="field">
+            <label for="agendaUsername">Usuário</label>
+            <input type="text" id="agendaUsername" placeholder="Digite seu usuário" />
+          </div>
+
+          <div class="field">
+            <label for="agendaPassword">Senha</label>
+            <input type="password" id="agendaPassword" placeholder="Digite sua senha" />
+          </div>
+
+          <div class="field field-full">
+            <button type="submit" class="btn-primary">Entrar</button>
+          </div>
+        </form>
+
+        <div id="agendaLoginMensagem" class="message hidden"></div>
+      </section>
+
+      <section id="agendaPainelSection" class="hidden">
+        <div class="panel-header row-between">
+          <div>
+            <h2 id="agendaTitulo">Agenda dos Barbeiros</h2>
+            <p id="agendaSubtitulo" class="muted"></p>
+          </div>
+          <button id="agendaLogoutBtn" class="btn-secondary">Sair</button>
+        </div>
+
+        <div id="resumoCards" class="cards-grid" style="margin-bottom: 22px;"></div>
+
+        <div class="panel-header" style="margin-bottom: 12px;">
+          <h2>Faturamento por barbeiro</h2>
+        </div>
+        <div class="chart-box">
+          <canvas id="graficoCanvas" width="900" height="320"></canvas>
+        </div>
+
+        <div class="panel-header" style="margin-top: 28px;">
+          <h2>Últimos atendimentos</h2>
+        </div>
+        <div id="ultimosAtendimentosWrap" class="table-wrap" style="margin-bottom: 24px;"></div>
+
+        <div class="form-grid compact" style="margin-bottom: 22px;">
+          <div class="field">
+            <label for="filtroData">Filtrar por data</label>
+            <input type="date" id="filtroData" />
+          </div>
+
+          <div class="field" style="align-self: end;">
+            <button id="filtrarAgendaBtn" type="button" class="btn-primary">Buscar agenda</button>
+          </div>
+        </div>
+
+        <div id="agendaTabelaWrap" class="table-wrap"></div>
+        <div id="agendaMensagem" class="message hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/agenda.js"></script>
+</body>
+</html>
